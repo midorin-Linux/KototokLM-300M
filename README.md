@@ -1,9 +1,10 @@
-# KototokGPT
+# KototokLM-300M
 
 [build-nanogpt](https://github.com/karpathy/build-nanogpt) の GPT-2 (124M) を、
 [kototok](https://github.com/sahenjp/kototok) トークナイザー (kototok_global_264k) と
 日本語データ [FineWeb2-Edu Japanese](https://huggingface.co/datasets/hotchpotch/fineweb-2-edu-japanese)
 でスクラッチ学習するためのコード。
+パラメータ数に関して本体は124M構成、語彙埋め込みを含めると約292Mとなります。
 
 重み: [midorin-Linux/KototokLM-300M-Base](https://huggingface.co/midorin-Linux/KototokLM-300M-Base)
 
@@ -31,4 +32,4 @@ uv run torchrun --standalone --nproc_per_node=8 -m kototokgpt.train --max_steps 
 
 ## 免責事項
 コード自体はkarpathy/build-nanogptを使用、参考にし手打ちで作成されたものですが、コメントなどはAIを使用しております。
-また実際にトレーニングに使われたコードではないです。ロカールでの学習・評価・生成・保存ができる最小限のコードとなっております。
+また実際にトレーニングに使われた完全なリポジトリではないです。ロカールでの学習・評価・生成・保存ができる最小限のコードとなっております。
